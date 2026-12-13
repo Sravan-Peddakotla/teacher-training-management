@@ -1,5 +1,26 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Tech Stack
+
+- Next.js 16 and React 19
+- TypeScript
+- Tailwind CSS
+- SQLite with sql.js
+- Next.js Route Handlers for the admin API
+- Lucide React for icons
+
+## AI Tools Used
+
+- GitHub Copilot with the Copilot SDK in Visual Studio Code
+
+## If I Had More Time
+
+- Add authentication for administrators and teachers.
+- Add role-based access control so administrators can manage modules and assignments while teachers can view their own training and completion records.
+- Add secure login, session management, password reset, and protected API routes.
+- Expand the data model for user accounts and training progress.
+- Add automated tests and stronger validation around authentication and API actions.
+
 ## Getting Started
 
 First, run the development server:
