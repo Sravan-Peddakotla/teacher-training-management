@@ -38,7 +38,9 @@ type DatabaseValue = string | number | Uint8Array | null;
 type QueryRow = Record<string, DatabaseValue>;
 const databasePath =
   process.env.TTM_DATABASE_PATH ??
-  path.resolve(process.cwd(), "../../backend/training.sqlite");
+  (process.env.VERCEL
+    ? path.join("/tmp", "nurche-training.sqlite")
+    : path.resolve(process.cwd(), "../../backend/training.sqlite"));
 fs.mkdirSync(path.dirname(databasePath), { recursive: true });
 
 const globalDatabase = globalThis as typeof globalThis & {
